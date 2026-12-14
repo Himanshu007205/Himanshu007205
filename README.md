@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a final-year Electronics and Communication Engineering student at SRM, specializing in Cyber-Physical Systems and focused on backend software and embedded systems.
+I’m Himanshu, a final-year ECE student at SRM interested in backend software and embedded systems. I’ve worked with Python APIs and databases on the backend, and with Embedded C, QNX, and sensor integration on the embedded side. What draws me to both is figuring out how different parts of a system communicate and tracing what went wrong when they don’t. I’m looking for early-career roles in either area.
 
 
 ## 🌐 Socials:
