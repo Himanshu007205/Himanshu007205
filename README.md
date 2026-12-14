@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>Embedded systems projects involving ESP32/ESP8266, sensor interfacing, real-time signal processing, and edge AI (TinyML). Focused on building low-cost, practical systems rather than demos.<br><br>👯 I’m looking to collaborate on<br>Embedded systems, IoT, edge AI, biomedical signal processing, and hardware–software co-design projects—especially those with real-world applications.<br><br>🤝 I’m looking for help with<br>Optimizing ML models for constrained hardware, advanced embedded Linux concepts, and improving system-level design for scalable IoT solutions.<br><br>🌱 I’m currently learning<br>Advanced Embedded C, RTOS fundamentals, computer architecture, signal processing for biomedical data, and applied machine learning for edge devices.<br><br>💬 Ask me about<br>ESP32, ESP8266, Embedded C/C++, IoT system design, ECG signal processing, TinyML, and integrating hardware with cloud platforms.
+I'm a final-year Electronics and Communication Engineering student at SRM, specializing in Cyber-Physical Systems and focused on backend software and embedded systems.
 
 
 ## 🌐 Socials:
